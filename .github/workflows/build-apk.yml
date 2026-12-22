@@ -17,7 +17,7 @@ jobs:
         with:
           gradle-version: 8.7
       - run: |
-          unzip -o TVHindiEnglishWriter_AndroidTV.zip
+          unzip -o "TVHindiEnglishWriter_AndroidTV (1).zip"
           if [ -f kruti_dev_101.ttf ]; then
             cp kruti_dev_101.ttf TVHindiEnglishWriter/app/src/main/assets/fonts/kruti_dev_101.ttf
           fi
